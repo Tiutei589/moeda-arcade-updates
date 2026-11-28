@@ -1,10 +1,21 @@
 {
  "versao": 21,
- "ultima": 21,
- "nome": "2.4.4",
- "notas": "Atualização certa",
+ "ultima": 22,
+ "nome": "2.4.5",
+ "notas": "Tablet e desempenho",
  "obrigatoria": false,
  "apk": "https://tiutei589.github.io/moeda-arcade-updates/",
  "apkDireto": "https://github.com/Tiutei589/moeda-arcade-updates/releases/download/app/MoedaArcade.apk",
- "patch": null
+ "patch": {
+  "v": 22,
+  "baseBuild": 47,
+  "raw": "https://raw.githubusercontent.com/Tiutei589/moeda-arcade-updates/main/patch/",
+  "arquivos": [
+   {
+    "p": "moedas.html",
+    "s": 835970,
+    "h": "850fb272a473"
+   }
+  ]
+ }
 }
