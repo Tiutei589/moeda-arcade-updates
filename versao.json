@@ -1,25 +1,10 @@
 {
- "versao": 20,
- "nome": "2.4.3",
- "notas": "Convidar amigo com QR code",
+ "versao": 21,
+ "ultima": 21,
+ "nome": "2.4.4",
+ "notas": "Atualização certa",
  "obrigatoria": false,
  "apk": "https://tiutei589.github.io/moeda-arcade-updates/",
  "apkDireto": "https://github.com/Tiutei589/moeda-arcade-updates/releases/download/app/MoedaArcade.apk",
- "patch": {
-  "v": 20,
-  "baseBuild": 46,
-  "raw": "https://raw.githubusercontent.com/Tiutei589/moeda-arcade-updates/main/patch/",
-  "arquivos": [
-   {
-    "p": "imagens/icones/teo_qr.webp",
-    "s": 110992,
-    "h": "85ec716c66ad"
-   },
-   {
-    "p": "moedas.html",
-    "s": 831706,
-    "h": "53de244a07a7"
-   }
-  ]
- }
+ "patch": null
 }
