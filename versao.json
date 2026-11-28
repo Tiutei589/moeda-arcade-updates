@@ -1,20 +1,20 @@
 {
  "versao": 21,
- "ultima": 23,
- "nome": "2.4.6",
- "notas": "Céu leve e sem emendas",
+ "ultima": 24,
+ "nome": "2.4.7",
+ "notas": "Sem aviso de arquivos",
  "obrigatoria": false,
  "apk": "https://tiutei589.github.io/moeda-arcade-updates/",
  "apkDireto": "https://github.com/Tiutei589/moeda-arcade-updates/releases/download/app/MoedaArcade.apk",
  "patch": {
-  "v": 23,
+  "v": 24,
   "baseBuild": 47,
-  "raw": "https://raw.githubusercontent.com/Tiutei589/moeda-arcade-updates/main/patch/",
+  "raw": "https://raw.githubusercontent.com/Tiutei589/moeda-arcade-updates/main/patch/v24/",
   "arquivos": [
    {
     "p": "moedas.html",
-    "s": 839878,
-    "h": "dc99dc60d733"
+    "s": 839919,
+    "h": "af273f8ac892"
    }
   ]
  }
