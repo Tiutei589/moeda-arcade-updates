@@ -108,7 +108,7 @@
   <meta name="theme-color" content="#1a1030">
   <meta name="mobile-web-app-capable" content="yes">
   <link rel="apple-touch-icon" href="icon-192.png">
-  <title>Moeda v2.4.7 - Céu leve e sem emendas</title>
+  <title>Moeda v2.4.8 - Letras sem tremer</title>
   <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
 
   <style>
@@ -3004,7 +3004,8 @@ function showAchievement(msg, ms) {   // um aviso por vez, curto, centralizado a
       }
       const busy = (COMBO_VISUAL_ON && state.fireOn) || fxP.length || minis.length || fxRings.length || fxStars.length || state.combo > 10 || state.isDragging
         || (state.mode === 'cup' && state.cupAuraT > 0) || Math.hypot(player.v[0], player.v[1]) > 45 || iceFxOn() || liraFxOn() || ckxFxOn();
-      if (!busy && (renderTick & 1)) return;   // só os mini cupcakes na tela: redesenha a 30 FPS
+      const camMove = Math.abs(state.camY - (renderFx.cy === undefined ? state.camY : renderFx.cy)) > 0.05; renderFx.cy = state.camY;   // BUG LETRAS TREMENDO: câmera andando = o fundo anda todo quadro; se esta camada pular quadro, letras/cupcakes ficam atrasados e "tremem"
+      if (!busy && !camMove && (renderTick & 1)) return;   // só os mini cupcakes na tela E câmera parada: redesenha a 30 FPS
       fxDirty = true; fxT++;
       fxG.clearRect(0, 0, fxW, fxH);
       fxG.save(); fxG.translate(0, state.camY);
@@ -9052,7 +9053,7 @@ html.brig-on .hud,html.brig-on .fs-btn,html.brig-on .combo,html.brig-on .store,h
 </style>
 <script>
 (function () {
-  const APP_VERSAO = 24;   // número desta versão do jogo. A cada lançamento, suba aqui E no versao.json
+  const APP_VERSAO = 25;   // número desta versão do jogo. A cada lançamento, suba aqui E no versao.json
   { const bv = document.getElementById('btVer'); if (bv) bv.textContent = 'v' + APP_VERSAO; }   // versão no canto da tela de carregamento
   const UPDATE_URLS = ['https://raw.githubusercontent.com/Tiutei589/moeda-arcade-updates/main/versao.json', 'https://raw.githubusercontent.com/Tiutei589/moeda-arcade-versao/main/versao.json'];   // links PÚBLICOS do versao.json (o 1º é o do patch/página; o 2º é o antigo, só se o 1º falhar)
   const UPDATE_URL = UPDATE_URLS[0];
